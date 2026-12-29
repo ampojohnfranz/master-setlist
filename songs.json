@@ -1,0 +1,3923 @@
+[
+  {
+    "title": "Collide",
+    "artist": "Howie Day",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:09",
+    "tags": [
+      "Acoustic",
+      "Alternative",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "001-collide-howie-day"
+  },
+  {
+    "title": "Say You Won't Let Go",
+    "artist": "James Arthur",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:31",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "002-say-you-won-t-let-go-james-arthur"
+  },
+  {
+    "title": "I Miss You",
+    "artist": "blink-182",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:47",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "003-i-miss-you-blink-182"
+  },
+  {
+    "title": "Your Song",
+    "artist": "Parokya ni Edgar",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "2:49",
+    "tags": [
+      "Acoustic",
+      "Alternative",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "004-your-song-parokya-ni-edgar"
+  },
+  {
+    "title": "Ako'y Sa'yo (Ika'y Akin Lamang)",
+    "artist": "Iaxe",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:05",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "005-ako-y-sa-yo-ika-y-akin-lamang-iaxe"
+  },
+  {
+    "title": "Oo",
+    "artist": "Up Dharma Down",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:01",
+    "tags": [
+      "Indie",
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "A",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "006-oo-up-dharma-down"
+  },
+  {
+    "title": "Sila",
+    "artist": "SUD",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "5:25",
+    "tags": [
+      "Indie",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "C",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "007-sila-sud"
+  },
+  {
+    "title": "Imahe",
+    "artist": "Magnus Haven",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:22",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "C",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "008-imahe-magnus-haven"
+  },
+  {
+    "title": "Wala Na Bang Pag-ibig",
+    "artist": "Jaya",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:39",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "D",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "009-wala-na-bang-pag-ibig-jaya"
+  },
+  {
+    "title": "Sunday Morning",
+    "artist": "Maroon 5",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:04",
+    "tags": [
+      "Pop",
+      "Jazz/Standard",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "Bm",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "010-sunday-morning-maroon-5"
+  },
+  {
+    "title": "Cherry Wine",
+    "artist": "Hozier",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:00",
+    "tags": [
+      "Acoustic",
+      "Folk",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "011-cherry-wine-hozier"
+  },
+  {
+    "title": "Nandito Ako",
+    "artist": "Ogie Alcasid",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:16",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "G",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "012-nandito-ako-ogie-alcasid"
+  },
+  {
+    "title": "Ikaw Sana",
+    "artist": "Ogie Alcasid",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:27",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "G",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "013-ikaw-sana-ogie-alcasid"
+  },
+  {
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:00",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "F",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "014-can-t-help-falling-in-love-elvis-presley"
+  },
+  {
+    "title": "Can't Smile Without You",
+    "artist": "Barry Manilow",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:12",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "015-can-t-smile-without-you-barry-manilow"
+  },
+  {
+    "title": "L-O-V-E",
+    "artist": "Nat King Cole",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:33",
+    "tags": [
+      "Jazz/Standard",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "016-l-o-v-e-nat-king-cole"
+  },
+  {
+    "title": "Fly Me to the Moon",
+    "artist": "Frank Sinatra",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:27",
+    "tags": [
+      "Jazz/Standard",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "017-fly-me-to-the-moon-frank-sinatra"
+  },
+  {
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:05",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "018-how-deep-is-your-love-bee-gees"
+  },
+  {
+    "title": "Sway",
+    "artist": "Michael Bublé",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:08",
+    "tags": [
+      "Jazz/Standard",
+      "Pop",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "019-sway-michael-bubl"
+  },
+  {
+    "title": "All My Life",
+    "artist": "America",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:57",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "020-all-my-life-america"
+  },
+  {
+    "title": "Through the Years",
+    "artist": "Kenny Rogers",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:22",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Country",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "021-through-the-years-kenny-rogers"
+  },
+  {
+    "title": "I'll Always Love You",
+    "artist": "Michael Johnson",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:26",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "022-i-ll-always-love-you-michael-johnson"
+  },
+  {
+    "title": "I Just Fall in Love Again",
+    "artist": "Anne Murray",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "2:49",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Country",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "023-i-just-fall-in-love-again-anne-murray"
+  },
+  {
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:33",
+    "tags": [
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "024-i-want-it-that-way-backstreet-boys"
+  },
+  {
+    "title": "Have You Ever Seen the Rain",
+    "artist": "Creedence Clearwater Revival",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:40",
+    "tags": [
+      "Classic",
+      "Rock",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "G#",
+    "capo": 1,
+    "note": "play G shape",
+    "source": "user",
+    "id": "025-have-you-ever-seen-the-rain-creedence-clearwater"
+  },
+  {
+    "title": "Put Your Head on My Shoulder",
+    "artist": "Paul Anka",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "2:36",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Jazz/Standard",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "026-put-your-head-on-my-shoulder-paul-anka"
+  },
+  {
+    "title": "Always Be My Baby",
+    "artist": "Mariah Carey",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:18",
+    "tags": [
+      "Pop",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "027-always-be-my-baby-mariah-carey"
+  },
+  {
+    "title": "More Than Words",
+    "artist": "Extreme",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:04",
+    "tags": [
+      "Acoustic",
+      "Rock",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "E",
+    "capo": 4,
+    "note": "play C shape",
+    "source": "user",
+    "id": "028-more-than-words-extreme"
+  },
+  {
+    "title": "Passenger Seat",
+    "artist": "Stephen Speaks",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:38",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "029-passenger-seat-stephen-speaks"
+  },
+  {
+    "title": "Heaven",
+    "artist": "Bryan Adams",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:03",
+    "tags": [
+      "Rock",
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "A",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "030-heaven-bryan-adams"
+  },
+  {
+    "title": "I'll Be",
+    "artist": "Edwin McCain",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:25",
+    "tags": [
+      "Acoustic",
+      "Alternative",
+      "Ballad"
+    ],
+    "key": "A",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "031-i-ll-be-edwin-mccain"
+  },
+  {
+    "title": "Right Here Waiting",
+    "artist": "Richard Marx",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:24",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "A",
+    "capo": 2,
+    "note": "play G shape",
+    "source": "user",
+    "id": "032-right-here-waiting-richard-marx"
+  },
+  {
+    "title": "Iris",
+    "artist": "Goo Goo Dolls",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:49",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "033-iris-goo-goo-dolls"
+  },
+  {
+    "title": "Way Sukod",
+    "artist": "Oh! Caraga",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:22",
+    "tags": [
+      "Acoustic",
+      "Indie",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "034-way-sukod-oh-caraga"
+  },
+  {
+    "title": "Ipanumpa Ko",
+    "artist": "Oh! Caraga",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:35",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "035-ipanumpa-ko-oh-caraga"
+  },
+  {
+    "title": "When I Met You",
+    "artist": "APO Hiking Society",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:02",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "036-when-i-met-you-apo-hiking-society"
+  },
+  {
+    "title": "Just the Two of Us",
+    "artist": "Grover Washington Jr. & Bill Withers",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:57",
+    "tags": [
+      "Jazz/Standard",
+      "R&B",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "037-just-the-two-of-us-grover-washington-jr-bill-wit"
+  },
+  {
+    "title": "If I Ain't Got You",
+    "artist": "Alicia Keys",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:48",
+    "tags": [
+      "R&B",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "038-if-i-ain-t-got-you-alicia-keys"
+  },
+  {
+    "title": "She Was Mine",
+    "artist": "AJ Rafael",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:36",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "039-she-was-mine-aj-rafael"
+  },
+  {
+    "title": "We Could Happen",
+    "artist": "AJ Rafael",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:27",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "040-we-could-happen-aj-rafael"
+  },
+  {
+    "title": "Little Things",
+    "artist": "One Direction",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:39",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "041-little-things-one-direction"
+  },
+  {
+    "title": "comethru",
+    "artist": "Jeremy Zucker",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:01",
+    "tags": [
+      "Indie",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "042-comethru-jeremy-zucker"
+  },
+  {
+    "title": "Truth",
+    "artist": "Bamboo",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:08",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "043-truth-bamboo"
+  },
+  {
+    "title": "Happiness",
+    "artist": "Rex Orange County",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:40",
+    "tags": [
+      "Indie",
+      "Pop",
+      "Jazz/Standard",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "044-happiness-rex-orange-county"
+  },
+  {
+    "title": "Best Friend",
+    "artist": "Rex Orange County",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "4:22",
+    "tags": [
+      "Indie",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "045-best-friend-rex-orange-county"
+  },
+  {
+    "title": "Best Part",
+    "artist": "Daniel Caesar ft. H.E.R.",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:29",
+    "tags": [
+      "R&B",
+      "Acoustic",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "046-best-part-daniel-caesar-ft-h-e-r"
+  },
+  {
+    "title": "No One",
+    "artist": "Alicia Keys",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:13",
+    "tags": [
+      "R&B",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "047-no-one-alicia-keys"
+  },
+  {
+    "title": "Get You",
+    "artist": "Daniel Caesar ft. Kali Uchis",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:38",
+    "tags": [
+      "R&B",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "048-get-you-daniel-caesar-ft-kali-uchis"
+  },
+  {
+    "title": "Japanese Denim",
+    "artist": "Daniel Caesar",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:30",
+    "tags": [
+      "R&B",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "049-japanese-denim-daniel-caesar"
+  },
+  {
+    "title": "I Like Me Better",
+    "artist": "Lauv",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:17",
+    "tags": [
+      "Pop",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "050-i-like-me-better-lauv"
+  },
+  {
+    "title": "Maybe the Night",
+    "artist": "Ben&Ben",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:37",
+    "tags": [
+      "Folk",
+      "Indie",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "051-maybe-the-night-ben-ben"
+  },
+  {
+    "title": "Leaves",
+    "artist": "Ben&Ben",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:10",
+    "tags": [
+      "Folk",
+      "Indie",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "052-leaves-ben-ben"
+  },
+  {
+    "title": "Araw-Araw",
+    "artist": "Ben&Ben",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:14",
+    "tags": [
+      "Folk",
+      "Indie",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "053-araw-araw-ben-ben"
+  },
+  {
+    "title": "Demonyo",
+    "artist": "juan karlos",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:39",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "054-demonyo-juan-karlos"
+  },
+  {
+    "title": "Harana",
+    "artist": "Parokya ni Edgar",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:01",
+    "tags": [
+      "Acoustic",
+      "Alternative",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "055-harana-parokya-ni-edgar"
+  },
+  {
+    "title": "Gitara",
+    "artist": "Parokya ni Edgar",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:49",
+    "tags": [
+      "Acoustic",
+      "Alternative",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "056-gitara-parokya-ni-edgar"
+  },
+  {
+    "title": "Hanggang Kailan (Umuwi Ka Na Baby)",
+    "artist": "Orange & Lemons",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:33",
+    "tags": [
+      "Alternative",
+      "Indie",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "057-hanggang-kailan-umuwi-ka-na-baby-orange-lemons"
+  },
+  {
+    "title": "Walang Iba",
+    "artist": "Ezra Band",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:21",
+    "tags": [
+      "Pop",
+      "Acoustic",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "058-walang-iba-ezra-band"
+  },
+  {
+    "title": "Palagi",
+    "artist": "TJ Monterde",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:38",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "059-palagi-tj-monterde"
+  },
+  {
+    "title": "Inday",
+    "artist": "TJ Monterde",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:52",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "060-inday-tj-monterde"
+  },
+  {
+    "title": "Puhon",
+    "artist": "TJ Monterde",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:45",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "061-puhon-tj-monterde"
+  },
+  {
+    "title": "Paraluman",
+    "artist": "Adie",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:12",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "062-paraluman-adie"
+  },
+  {
+    "title": "Mahika",
+    "artist": "Adie & Janine Berdin",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:22",
+    "tags": [
+      "Pop",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "063-mahika-adie-janine-berdin"
+  },
+  {
+    "title": "Tahanan",
+    "artist": "Adie",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:53",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "064-tahanan-adie"
+  },
+  {
+    "title": "Happy w u",
+    "artist": "Arthur Nery",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:34",
+    "tags": [
+      "R&B",
+      "Indie",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "065-happy-w-u-arthur-nery"
+  },
+  {
+    "title": "Binibini",
+    "artist": "Zack Tabudlo",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:41",
+    "tags": [
+      "Pop",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "066-binibini-zack-tabudlo"
+  },
+  {
+    "title": "Nangangamba",
+    "artist": "Zack Tabudlo",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:38",
+    "tags": [
+      "Pop",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "067-nangangamba-zack-tabudlo"
+  },
+  {
+    "title": "When You Say Nothing at All",
+    "artist": "Ronan Keating",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:14",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Country",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "068-when-you-say-nothing-at-all-ronan-keating"
+  },
+  {
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:13",
+    "tags": [
+      "Classic",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "F#",
+    "capo": 2,
+    "note": "play E shape",
+    "source": "user",
+    "id": "069-every-breath-you-take-the-police"
+  },
+  {
+    "title": "Say Something",
+    "artist": "A Great Big World & Christina Aguilera",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:49",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "070-say-something-a-great-big-world-christina-aguile"
+  },
+  {
+    "title": "Better Days",
+    "artist": "Franco",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:35",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "071-better-days-franco"
+  },
+  {
+    "title": "Castaway",
+    "artist": "Franco",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:21",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Reggae",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "072-castaway-franco"
+  },
+  {
+    "title": "You and Me",
+    "artist": "Lifehouse",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:15",
+    "tags": [
+      "Alternative",
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "073-you-and-me-lifehouse"
+  },
+  {
+    "title": "Unchained Melody",
+    "artist": "The Righteous Brothers",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:36",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "074-unchained-melody-the-righteous-brothers"
+  },
+  {
+    "title": "Heaven Knows",
+    "artist": "Rick Price",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:20",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "A",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "075-heaven-knows-rick-price"
+  },
+  {
+    "title": "Try to Remember",
+    "artist": "The Brothers Four",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:10",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "076-try-to-remember-the-brothers-four"
+  },
+  {
+    "title": "Maging Sino Ka Man",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:34",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "077-maging-sino-ka-man-rey-valera"
+  },
+  {
+    "title": "Yellow Bird",
+    "artist": "The Brothers Four",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:30",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "078-yellow-bird-the-brothers-four"
+  },
+  {
+    "title": "Love Me for What I Am",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:29",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "079-love-me-for-what-i-am-carpenters"
+  },
+  {
+    "title": "(They Long to Be) Close to You",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:40",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "080-they-long-to-be-close-to-you-carpenters"
+  },
+  {
+    "title": "I Won't Last a Day Without You",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:55",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "081-i-won-t-last-a-day-without-you-carpenters"
+  },
+  {
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:32",
+    "tags": [
+      "Acoustic",
+      "Classic",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "082-tears-in-heaven-eric-clapton"
+  },
+  {
+    "title": "Sanctuary",
+    "artist": "Joji",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:00",
+    "tags": [
+      "Indie",
+      "R&B",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "083-sanctuary-joji"
+  },
+  {
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "8:33",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "084-american-pie-don-mclean"
+  },
+  {
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:36",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "085-leaving-on-a-jet-plane-john-denver"
+  },
+  {
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:10",
+    "tags": [
+      "Folk",
+      "Country",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "086-take-me-home-country-roads-john-denver"
+  },
+  {
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:33",
+    "tags": [
+      "Pop",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "087-mamma-mia-abba"
+  },
+  {
+    "title": "Can't Take My Eyes Off You",
+    "artist": "Frankie Valli",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:23",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Jazz/Standard",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "088-can-t-take-my-eyes-off-you-frankie-valli"
+  },
+  {
+    "title": "Uhaw (Tayong Lahat)",
+    "artist": "Dilaw",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:01",
+    "tags": [
+      "Indie",
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "089-uhaw-tayong-lahat-dilaw"
+  },
+  {
+    "title": "One Day",
+    "artist": "Matisyahu",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:27",
+    "tags": [
+      "Reggae",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "090-one-day-matisyahu"
+  },
+  {
+    "title": "Santeria",
+    "artist": "Sublime",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:03",
+    "tags": [
+      "Reggae",
+      "Rock",
+      "Alternative",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "091-santeria-sublime"
+  },
+  {
+    "title": "Just Once",
+    "artist": "James Ingram",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:32",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "092-just-once-james-ingram"
+  },
+  {
+    "title": "I Started a Joke",
+    "artist": "Bee Gees",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:08",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "093-i-started-a-joke-bee-gees"
+  },
+  {
+    "title": "Vincent",
+    "artist": "Don McLean",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:59",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "094-vincent-don-mclean"
+  },
+  {
+    "title": "Leader of the Band",
+    "artist": "Dan Fogelberg",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:16",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "095-leader-of-the-band-dan-fogelberg"
+  },
+  {
+    "title": "How Can I Tell Her",
+    "artist": "Lobo",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:20",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "096-how-can-i-tell-her-lobo"
+  },
+  {
+    "title": "Maybe This Time",
+    "artist": "Michael Murphy",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:59",
+    "tags": [
+      "Ballad",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "097-maybe-this-time-michael-murphy"
+  },
+  {
+    "title": "Heaven Knows (This Angel Has Flown)",
+    "artist": "Orange & Lemons",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:59",
+    "tags": [
+      "Alternative",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "098-heaven-knows-this-angel-has-flown-orange-lemons"
+  },
+  {
+    "title": "Eraser",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:47",
+    "tags": [
+      "Pop",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "099-eraser-ed-sheeran"
+  },
+  {
+    "title": "Castle on the Hill",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "4:21",
+    "tags": [
+      "Pop",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "100-castle-on-the-hill-ed-sheeran"
+  },
+  {
+    "title": "Dive",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:58",
+    "tags": [
+      "Pop",
+      "R&B",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "101-dive-ed-sheeran"
+  },
+  {
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:53",
+    "tags": [
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "102-shape-of-you-ed-sheeran"
+  },
+  {
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:23",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "103-perfect-ed-sheeran"
+  },
+  {
+    "title": "Galway Girl",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "2:50",
+    "tags": [
+      "Folk",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "104-galway-girl-ed-sheeran"
+  },
+  {
+    "title": "Happier",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:27",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "105-happier-ed-sheeran"
+  },
+  {
+    "title": "New Man",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:09",
+    "tags": [
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "106-new-man-ed-sheeran"
+  },
+  {
+    "title": "Hearts Don't Break Around Here",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:08",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "107-hearts-don-t-break-around-here-ed-sheeran"
+  },
+  {
+    "title": "What Do I Know?",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:57",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Folk"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "108-what-do-i-know-ed-sheeran"
+  },
+  {
+    "title": "How Would You Feel (Paean)",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:40",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "109-how-would-you-feel-paean-ed-sheeran"
+  },
+  {
+    "title": "Supermarket Flowers",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:41",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "110-supermarket-flowers-ed-sheeran"
+  },
+  {
+    "title": "Barcelona",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:11",
+    "tags": [
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "111-barcelona-ed-sheeran"
+  },
+  {
+    "title": "Bibia Be Ye Ye",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "2:56",
+    "tags": [
+      "Pop",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "112-bibia-be-ye-ye-ed-sheeran"
+  },
+  {
+    "title": "Nancy Mulligan",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "2:59",
+    "tags": [
+      "Folk",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "113-nancy-mulligan-ed-sheeran"
+  },
+  {
+    "title": "Save Myself",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:07",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "114-save-myself-ed-sheeran"
+  },
+  {
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:41",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "115-thinking-out-loud-ed-sheeran"
+  },
+  {
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:19",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "116-photograph-ed-sheeran"
+  },
+  {
+    "title": "The A Team",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:18",
+    "tags": [
+      "Folk",
+      "Acoustic",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "117-the-a-team-ed-sheeran"
+  },
+  {
+    "title": "Tenerife Sea",
+    "artist": "Ed Sheeran",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:01",
+    "tags": [
+      "Folk",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "118-tenerife-sea-ed-sheeran"
+  },
+  {
+    "title": "Blackbird",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:18",
+    "tags": [
+      "Acoustic",
+      "Folk",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "119-blackbird-the-beatles"
+  },
+  {
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "2:05",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "120-yesterday-the-beatles"
+  },
+  {
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:03",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "121-let-it-be-the-beatles"
+  },
+  {
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:35",
+    "tags": [
+      "Classic",
+      "Rock",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "122-hey-jude-the-beatles"
+  },
+  {
+    "title": "In My Life",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:27",
+    "tags": [
+      "Classic",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "123-in-my-life-the-beatles"
+  },
+  {
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:05",
+    "tags": [
+      "Acoustic",
+      "Folk",
+      "Classic",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "124-here-comes-the-sun-the-beatles"
+  },
+  {
+    "title": "Make It with You",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:12",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "125-make-it-with-you-bread"
+  },
+  {
+    "title": "If",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "2:35",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "126-if-bread"
+  },
+  {
+    "title": "Everything I Own",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:07",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "127-everything-i-own-bread"
+  },
+  {
+    "title": "Aubrey",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:39",
+    "tags": [
+      "Classic",
+      "Folk",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "128-aubrey-bread"
+  },
+  {
+    "title": "Top of the World",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "2:59",
+    "tags": [
+      "Classic",
+      "Pop",
+      "Country",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "129-top-of-the-world-carpenters"
+  },
+  {
+    "title": "Yesterday Once More",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:59",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "130-yesterday-once-more-carpenters"
+  },
+  {
+    "title": "Rainy Days and Mondays",
+    "artist": "Carpenters",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:36",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "131-rainy-days-and-mondays-carpenters"
+  },
+  {
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:18",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "132-wonderwall-oasis"
+  },
+  {
+    "title": "Don't Look Back in Anger",
+    "artist": "Oasis",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:48",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "133-don-t-look-back-in-anger-oasis"
+  },
+  {
+    "title": "Champagne Supernova",
+    "artist": "Oasis",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "5:10",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "134-champagne-supernova-oasis"
+  },
+  {
+    "title": "Stop Crying Your Heart Out",
+    "artist": "Oasis",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "5:03",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "135-stop-crying-your-heart-out-oasis"
+  },
+  {
+    "title": "Kahit Maputi Na ang Buhok Ko",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:14",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "136-kahit-maputi-na-ang-buhok-ko-rey-valera"
+  },
+  {
+    "title": "Pangako Sa'yo",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "137-pangako-sa-yo-rey-valera"
+  },
+  {
+    "title": "Walang Kapalit",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:08",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "138-walang-kapalit-rey-valera"
+  },
+  {
+    "title": "Malayo Pa ang Umaga",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "2:58",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "139-malayo-pa-ang-umaga-rey-valera"
+  },
+  {
+    "title": "Greenfields",
+    "artist": "The Brothers Four",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:04",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "140-greenfields-the-brothers-four"
+  },
+  {
+    "title": "500 Miles",
+    "artist": "The Brothers Four",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "2:46",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "141-500-miles-the-brothers-four"
+  },
+  {
+    "title": "With a Smile",
+    "artist": "Eraserheads",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:39",
+    "tags": [
+      "Alternative",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "142-with-a-smile-eraserheads"
+  },
+  {
+    "title": "Ang Huling El Bimbo",
+    "artist": "Eraserheads",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "7:29",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "143-ang-huling-el-bimbo-eraserheads"
+  },
+  {
+    "title": "Magasin",
+    "artist": "Eraserheads",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "4:11",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "144-magasin-eraserheads"
+  },
+  {
+    "title": "Pare Ko",
+    "artist": "Eraserheads",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "5:24",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "145-pare-ko-eraserheads"
+  },
+  {
+    "title": "Ligaya",
+    "artist": "Eraserheads",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "4:29",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "146-ligaya-eraserheads"
+  },
+  {
+    "title": "Huwag Mo Nang Itanong",
+    "artist": "Eraserheads",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:11",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "147-huwag-mo-nang-itanong-eraserheads"
+  },
+  {
+    "title": "Balay ni Mayang",
+    "artist": "Martina San Diego & Kyle Juliano",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:36",
+    "tags": [
+      "Acoustic",
+      "Folk",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "148-balay-ni-mayang-martina-san-diego-kyle-juliano"
+  },
+  {
+    "title": "Duyog",
+    "artist": "Jewel Villaflores",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:58",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "149-duyog-jewel-villaflores"
+  },
+  {
+    "title": "HahahaHasula",
+    "artist": "Kurt Fick",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:55",
+    "tags": [
+      "Pop",
+      "Acoustic",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "150-hahahahasula-kurt-fick"
+  },
+  {
+    "title": "Pero Atik Ra",
+    "artist": "Jacky Chang",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:44",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "151-pero-atik-ra-jacky-chang"
+  },
+  {
+    "title": "Sine-Sine",
+    "artist": "Missing Filemon",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "3:32",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "152-sine-sine-missing-filemon"
+  },
+  {
+    "title": "Englisera",
+    "artist": "Missing Filemon",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "3:18",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "153-englisera-missing-filemon"
+  },
+  {
+    "title": "Usahay",
+    "artist": "Pilita Corrales",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:15",
+    "tags": [
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "154-usahay-pilita-corrales"
+  },
+  {
+    "title": "Matud Nila",
+    "artist": "Ben Zubiri",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:05",
+    "tags": [
+      "Classic",
+      "Folk",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "155-matud-nila-ben-zubiri"
+  },
+  {
+    "title": "Labyu Langga",
+    "artist": "Jerika Teodorico",
+    "language": "Bisaya",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:46",
+    "tags": [
+      "Pop",
+      "Acoustic",
+      "Indie"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "156-labyu-langga-jerika-teodorico"
+  },
+  {
+    "title": "Tadhana",
+    "artist": "Up Dharma Down",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "3:42",
+    "tags": [
+      "Indie",
+      "Alternative",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "157-tadhana-up-dharma-down"
+  },
+  {
+    "title": "Kathang Isip",
+    "artist": "Ben&Ben",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:18",
+    "tags": [
+      "Folk",
+      "Indie",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "158-kathang-isip-ben-ben"
+  },
+  {
+    "title": "Pasilyo",
+    "artist": "SunKissed Lola",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:30",
+    "tags": [
+      "Indie",
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "159-pasilyo-sunkissed-lola"
+  },
+  {
+    "title": "Raining in Manila",
+    "artist": "Lola Amour",
+    "language": "Mixed",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "4:43",
+    "tags": [
+      "Indie",
+      "Pop",
+      "Alternative",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "160-raining-in-manila-lola-amour"
+  },
+  {
+    "title": "Ere",
+    "artist": "juan karlos",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:42",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "161-ere-juan-karlos"
+  },
+  {
+    "title": "Buwan",
+    "artist": "juan karlos",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:45",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "162-buwan-juan-karlos"
+  },
+  {
+    "title": "Pagsamo",
+    "artist": "Arthur Nery",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:56",
+    "tags": [
+      "R&B",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "163-pagsamo-arthur-nery"
+  },
+  {
+    "title": "Higa",
+    "artist": "Arthur Nery",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:08",
+    "tags": [
+      "R&B",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "164-higa-arthur-nery"
+  },
+  {
+    "title": "214",
+    "artist": "Rivermaya",
+    "language": "English",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:32",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "165-214-rivermaya"
+  },
+  {
+    "title": "Elesi",
+    "artist": "Rivermaya",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:16",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "166-elesi-rivermaya"
+  },
+  {
+    "title": "Kisapmata",
+    "artist": "Rivermaya",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:42",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "167-kisapmata-rivermaya"
+  },
+  {
+    "title": "Kundiman",
+    "artist": "Silent Sanctuary",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:26",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "168-kundiman-silent-sanctuary"
+  },
+  {
+    "title": "Ikaw Lamang",
+    "artist": "Silent Sanctuary",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:10",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "169-ikaw-lamang-silent-sanctuary"
+  },
+  {
+    "title": "Sa'yo",
+    "artist": "Silent Sanctuary",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:16",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "170-sa-yo-silent-sanctuary"
+  },
+  {
+    "title": "Jopay",
+    "artist": "Mayonnaise",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Upbeat",
+    "duration": "3:51",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "171-jopay-mayonnaise"
+  },
+  {
+    "title": "Bakit Part 2",
+    "artist": "Mayonnaise",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:35",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "172-bakit-part-2-mayonnaise"
+  },
+  {
+    "title": "Halaga",
+    "artist": "Parokya ni Edgar",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "5:28",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "173-halaga-parokya-ni-edgar"
+  },
+  {
+    "title": "Torete",
+    "artist": "Moonstar88",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:30",
+    "tags": [
+      "Alternative",
+      "Acoustic",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "174-torete-moonstar88"
+  },
+  {
+    "title": "Migraine",
+    "artist": "Moonstar88",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "4:27",
+    "tags": [
+      "Alternative",
+      "Acoustic",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "175-migraine-moonstar88"
+  },
+  {
+    "title": "Mundo",
+    "artist": "IV of Spades",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Mid",
+    "duration": "5:49",
+    "tags": [
+      "Indie",
+      "Alternative",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "176-mundo-iv-of-spades"
+  },
+  {
+    "title": "Huling Sandali",
+    "artist": "December Avenue",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "5:38",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "177-huling-sandali-december-avenue"
+  },
+  {
+    "title": "Sa Ngalan ng Pag-ibig",
+    "artist": "December Avenue",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:45",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "178-sa-ngalan-ng-pag-ibig-december-avenue"
+  },
+  {
+    "title": "Kung 'Di Rin Lang Ikaw",
+    "artist": "December Avenue & Moira Dela Torre",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:27",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "179-kung-di-rin-lang-ikaw-december-avenue-moira-dela"
+  },
+  {
+    "title": "Tagpuan",
+    "artist": "Moira Dela Torre",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:20",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "180-tagpuan-moira-dela-torre"
+  },
+  {
+    "title": "Ikaw",
+    "artist": "Yeng Constantino",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "4:43",
+    "tags": [
+      "Ballad",
+      "Pop",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "181-ikaw-yeng-constantino"
+  },
+  {
+    "title": "Terrified",
+    "artist": "Katharine McPhee",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:56",
+    "tags": [
+      "Pop",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "182-terrified-katharine-mcphee"
+  },
+  {
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "4:02",
+    "tags": [
+      "Pop",
+      "Reggae",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "183-i-m-yours-jason-mraz"
+  },
+  {
+    "title": "Lucky",
+    "artist": "Jason Mraz & Colbie Caillat",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:09",
+    "tags": [
+      "Pop",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "184-lucky-jason-mraz-colbie-caillat"
+  },
+  {
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:24",
+    "tags": [
+      "Indie",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "185-riptide-vance-joy"
+  },
+  {
+    "title": "Ho Hey",
+    "artist": "The Lumineers",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "2:43",
+    "tags": [
+      "Folk",
+      "Indie",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "186-ho-hey-the-lumineers"
+  },
+  {
+    "title": "Creep",
+    "artist": "Radiohead",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:58",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "187-creep-radiohead"
+  },
+  {
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:56",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "188-fast-car-tracy-chapman"
+  },
+  {
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:01",
+    "tags": [
+      "Indie",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "189-take-me-to-church-hozier"
+  },
+  {
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:35",
+    "tags": [
+      "Folk",
+      "Classic",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "190-hallelujah-jeff-buckley"
+  },
+  {
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "2:58",
+    "tags": [
+      "Classic",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "191-stand-by-me-ben-e-king"
+  },
+  {
+    "title": "Brown Eyed Girl",
+    "artist": "Van Morrison",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:03",
+    "tags": [
+      "Classic",
+      "Rock",
+      "Folk",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "192-brown-eyed-girl-van-morrison"
+  },
+  {
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:40",
+    "tags": [
+      "Pop",
+      "R&B",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "193-just-the-way-you-are-bruno-mars"
+  },
+  {
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "4:29",
+    "tags": [
+      "Alternative",
+      "Rock",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "194-yellow-coldplay"
+  },
+  {
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "4:55",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "195-fix-you-coldplay"
+  },
+  {
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "5:09",
+    "tags": [
+      "Alternative",
+      "Ballad",
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "expanded",
+    "id": "196-the-scientist-coldplay"
+  },
+  {
+    "title": "Diary",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-diary"
+  },
+  {
+    "title": "Baby I'm-a Want You",
+    "artist": "Bread",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-baby-i-m-a-want-you"
+  },
+  {
+    "title": "Annie's Song",
+    "artist": "John Denver",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Folk",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-annie-s-song"
+  },
+  {
+    "title": "Take Me Home",
+    "artist": "",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-take-me-home"
+  },
+  {
+    "title": "Tayong Dalawa",
+    "artist": "Rey Valera",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Ballad",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-tayong-dalawa"
+  },
+  {
+    "title": "Here, There and Everywhere",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Classic",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-here-there-and-everywhere"
+  },
+  {
+    "title": "I Will",
+    "artist": "The Beatles",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Classic",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-i-will"
+  },
+  {
+    "title": "Quando",
+    "artist": "",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Classic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-quando"
+  },
+  {
+    "title": "Hey Barbara",
+    "artist": "",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-hey-barbara"
+  },
+  {
+    "title": "An Art Gallery",
+    "artist": "",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-an-art-gallery"
+  },
+  {
+    "title": "San Francisco Street",
+    "artist": "Sun Rai",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Indie",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-san-francisco-street"
+  },
+  {
+    "title": "Midnight Sky",
+    "artist": "Miley Cyrus",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:30",
+    "tags": [
+      "Pop",
+      "Rock"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-midnight-sky"
+  },
+  {
+    "title": "Double Take",
+    "artist": "Dhruv",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "R&B",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-double-take"
+  },
+  {
+    "title": "7/11",
+    "artist": "Beyoncé",
+    "language": "English",
+    "origin": "International",
+    "energy": "Upbeat",
+    "duration": "3:30",
+    "tags": [
+      "Pop",
+      "R&B"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-7-11"
+  },
+  {
+    "title": "Bawat Piyesa",
+    "artist": "Munimuni",
+    "language": "Filipino",
+    "origin": "OPM",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Indie",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-bawat-piyesa"
+  },
+  {
+    "title": "If the World Was Ending",
+    "artist": "JP Saxe ft. Julia Michaels",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Ballad"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-if-the-world-was-ending"
+  },
+  {
+    "title": "Thick and Thin",
+    "artist": "LANY",
+    "language": "English",
+    "origin": "International",
+    "energy": "Slow",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Pop"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-thick-and-thin"
+  },
+  {
+    "title": "The Man Who Can't Be Moved",
+    "artist": "The Script",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Alternative"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-the-man-who-can-t-be-moved"
+  },
+  {
+    "title": "Breakeven",
+    "artist": "The Script",
+    "language": "English",
+    "origin": "International",
+    "energy": "Mid",
+    "duration": "3:30",
+    "tags": [
+      "Acoustic",
+      "Pop",
+      "Alternative"
+    ],
+    "key": "",
+    "capo": 0,
+    "note": "",
+    "source": "user",
+    "id": "note-breakeven"
+  }
+]
+
