@@ -1,0 +1,20 @@
+{
+  "name": "Master Setlist",
+  "short_name": "Setlist",
+  "description": "Personal acoustic repertoire and setlist generator",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f6ef",
+  "theme_color": "#10251f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
