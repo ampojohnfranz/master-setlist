@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#10251f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Master Setlist" />
+  <title>Master Setlist</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <svg class="brand-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+        <line x1="3" y1="6" x2="15" y2="6" stroke="#e8edf5" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="3" y1="12" x2="21" y2="12" stroke="#d8ec9f" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="3" y1="18" x2="12" y2="18" stroke="#8f9db6" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="19" cy="18" r="2.2" fill="#d8ec9f"/>
+      </svg>
+      <span class="brand-name">MASTER SETLIST</span>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Views">
+      <button type="button" class="tab active" data-view="generator" role="tab" aria-selected="true">Generator</button>
+      <button type="button" class="tab" data-view="library" role="tab" aria-selected="false">Library <span id="tab-count" class="tab-count">0</span></button>
+    </nav>
+
+    <div class="topbar-right">
+      <button type="button" id="btn-stage" class="btn btn-ghost" title="Stage View">Stage</button>
+      <button type="button" id="btn-saved" class="btn btn-ghost" title="Saved Sets">Saved <span id="saved-count" class="mono muted">0</span></button>
+      <button type="button" id="btn-data" class="btn btn-ghost" title="Backup and Sync">Data</button>
+      <button type="button" id="btn-add-song" class="btn btn-primary">
+        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2.5v11M2.5 8h11"/></svg>
+        <span>Add</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== GENERATOR VIEW ==================== -->
+    <section id="view-generator" class="view active">
+      <div class="control-bar">
+        <div class="control-group">
+          <span class="micro-label">Songs</span>
+          <div class="count-pills" id="count-pills">
+            <button type="button" class="pill" data-count="5">5</button>
+            <button type="button" class="pill" data-count="6">6</button>
+            <button type="button" class="pill active" data-count="8">8</button>
+            <button type="button" class="pill" data-count="10">10</button>
+            <input type="number" id="gen-count" min="5" max="10" value="8" class="count-input mono" aria-label="Custom song count" />
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label class="micro-label" for="gen-pacing">Flow</label>
+          <select id="gen-pacing" class="select-sm">
+            <option value="random">Random</option>
+            <option value="build">Build Up</option>
+            <option value="arc">Arc</option>
+            <option value="wind">Wind Down</option>
+          </select>
+        </div>
+
+        <div class="control-group toggles">
+          <label class="check-label" title="Avoid repeating songs across generated sets until reset">
+            <input type="checkbox" id="opt-avoid-repeat" checked />
+            <span>Skip rolled</span>
+          </label>
+          <label class="check-label" title="Avoid placing the same artist consecutively">
+            <input type="checkbox" id="opt-no-adj-artist" checked />
+            <span>Spread artists</span>
+          </label>
+        </div>
+
+        <div class="control-actions">
+          <button type="button" id="btn-generate" class="btn btn-primary btn-generate">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 8a5 5 0 1 1-1.5-3.6M13 2.5v3h-3"/></svg>
+            Generate
+          </button>
+          <button type="button" id="btn-reroll-unlocked" class="btn btn-secondary" title="Keep locked rows and replace the rest">Reroll unlocked</button>
+          <button type="button" id="btn-add-one" class="btn btn-secondary" title="Append one matching song">+1</button>
+          <button type="button" id="btn-toggle-filters" class="btn btn-ghost">
+            Filters <span id="active-filter-badge" class="badge-dot hidden">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="gen-filters" class="filters-panel">
+        <div class="filter-row">
+          <span class="filter-label">Language</span>
+          <div id="filter-lang" class="chip-group"></div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">Origin</span>
+          <div id="filter-origin" class="chip-group"></div>
+          <span class="filter-label inline-gap">Energy</span>
+          <div id="filter-energy" class="chip-group"></div>
+          <span class="filter-label inline-gap">Source</span>
+          <div id="filter-source" class="chip-group"></div>
+        </div>
+        <div class="filter-row">
+          <div class="filter-label-stack">
+            <span class="filter-label">Tags</span>
+            <button type="button" id="btn-tag-mode" class="mini-link" title="Switch tag matching between Any and All">Any</button>
+          </div>
+          <div id="filter-tags" class="chip-group"></div>
+        </div>
+        <div class="filter-row filter-row-selects">
+          <div class="select-wrap">
+            <span class="filter-label">Artist</span>
+            <select id="filter-artist" class="select-sm"></select>
+          </div>
+          <div class="select-wrap">
+            <span class="filter-label">Key</span>
+            <select id="filter-key" class="select-sm"></select>
+          </div>
+          <div class="select-wrap grow">
+            <span class="filter-label">Search</span>
+            <input type="search" id="filter-search" class="input-sm" placeholder="Title or artist..." />
+          </div>
+          <button type="button" id="btn-clear-filters" class="btn btn-ghost btn-xs">Clear</button>
+        </div>
+        <div class="filter-status">
+          <span id="match-summary" class="mono">0 matching</span>
+          <span class="sep">·</span>
+          <span id="pool-summary" class="mono">0 unused</span>
+          <button type="button" id="btn-reset-pool" class="mini-link">Reset pool</button>
+        </div>
+      </div>
+
+      <div id="gen-notice" class="notice hidden"></div>
+
+      <div class="set-header">
+        <div class="set-meta">
+          <span class="set-title">Current Set</span>
+          <span id="set-stats" class="mono muted">0 songs · 0:00</span>
+        </div>
+        <div class="set-actions">
+          <button type="button" id="btn-copy-set" class="btn btn-ghost btn-xs">Copy</button>
+          <button type="button" id="btn-save-set" class="btn btn-ghost btn-xs">Save set</button>
+          <button type="button" id="btn-mark-played" class="btn btn-ghost btn-xs" title="Mark all songs in this set as used in pool">Mark used</button>
+          <button type="button" id="btn-clear-set" class="btn btn-ghost btn-xs danger-text">Clear</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="song-table setlist-table">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th class="col-title">Title</th>
+              <th class="col-artist">Artist</th>
+              <th class="col-key">Key / Capo</th>
+              <th class="col-lang">Lang</th>
+              <th class="col-energy">Energy</th>
+              <th class="col-dur">Dur</th>
+              <th class="col-actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="setlist-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== LIBRARY VIEW ==================== -->
+    <section id="view-library" class="view">
+      <div class="lib-toolbar">
+        <input type="search" id="lib-search" class="input-sm lib-search" placeholder="Search title, artist, key, tag... (/)" />
+        <select id="lib-lang" class="select-sm" aria-label="Filter language">
+          <option value="All">All langs</option>
+          <option value="English">English</option>
+          <option value="Filipino">Filipino</option>
+          <option value="Bisaya">Bisaya</option>
+          <option value="Mixed">Mixed</option>
+        </select>
+        <select id="lib-origin" class="select-sm" aria-label="Filter origin">
+          <option value="All">All origins</option>
+          <option value="OPM">OPM</option>
+          <option value="International">Int'l</option>
+        </select>
+        <select id="lib-tag" class="select-sm" aria-label="Filter tag"></select>
+        <select id="lib-energy" class="select-sm" aria-label="Filter energy">
+          <option value="All">All energy</option>
+          <option value="Slow">Slow</option>
+          <option value="Mid">Mid</option>
+          <option value="Upbeat">Upbeat</option>
+        </select>
+        <select id="lib-key" class="select-sm" aria-label="Filter key"></select>
+        <select id="lib-source" class="select-sm" aria-label="Filter source">
+          <option value="All">All sources</option>
+          <option value="user">From Notes</option>
+          <option value="expanded">Expanded</option>
+        </select>
+        <button type="button" id="lib-clear" class="btn btn-ghost btn-xs">Clear</button>
+      </div>
+
+      <div class="set-header">
+        <div class="set-meta">
+          <span id="lib-stats" class="mono muted">0 songs</span>
+        </div>
+        <div class="set-actions">
+          <button type="button" id="btn-lib-add" class="btn btn-ghost btn-xs">+ Add song</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="song-table library-table">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th class="col-title sortable" data-sort="title">Title</th>
+              <th class="col-artist sortable" data-sort="artist">Artist</th>
+              <th class="col-key sortable" data-sort="key">Key / Capo</th>
+              <th class="col-lang sortable" data-sort="language">Lang</th>
+              <th class="col-tags">Tags</th>
+              <th class="col-energy sortable" data-sort="energy">Energy</th>
+              <th class="col-dur sortable" data-sort="duration">Dur</th>
+              <th class="col-actions">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="library-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ADD / EDIT SONG MODAL ==================== -->
+  <div id="modal-song" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="song-modal-title">
+    <div class="modal-backdrop" data-close="modal-song"></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="song-modal-title">Add Song</h2>
+        <button type="button" class="icon-btn" data-close="modal-song" aria-label="Close">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l10 10M13 3L3 13"/></svg>
+        </button>
+      </div>
+      <form id="form-song" class="modal-body">
+        <input type="hidden" id="song-id" />
+        <div class="form-grid-2">
+          <label class="field">
+            <span>Title *</span>
+            <input type="text" id="song-title" required autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>Artist</span>
+            <input type="text" id="song-artist" list="artist-list" autocomplete="off" />
+            <datalist id="artist-list"></datalist>
+          </label>
+        </div>
+
+        <div id="dup-warning" class="dup-warning hidden"></div>
+
+        <div class="form-grid-3">
+          <label class="field">
+            <span>Key</span>
+            <select id="song-key"></select>
+          </label>
+          <label class="field">
+            <span>Capo</span>
+            <select id="song-capo">
+              <option value="0">None</option>
+              <option value="1">Capo 1</option>
+              <option value="2">Capo 2</option>
+              <option value="3">Capo 3</option>
+              <option value="4">Capo 4</option>
+              <option value="5">Capo 5</option>
+              <option value="6">Capo 6</option>
+              <option value="7">Capo 7</option>
+              <option value="8">Capo 8</option>
+              <option value="9">Capo 9</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Shape / Note</span>
+            <input type="text" id="song-note" placeholder="auto e.g. play G" autocomplete="off" />
+          </label>
+        </div>
+
+        <div id="capo-hint" class="capo-hint hidden"></div>
+
+        <div class="form-grid-4">
+          <label class="field">
+            <span>Language</span>
+            <select id="song-lang">
+              <option value="English">English</option>
+              <option value="Filipino">Filipino</option>
+              <option value="Bisaya">Bisaya</option>
+              <option value="Mixed">Mixed</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Origin</span>
+            <select id="song-origin">
+              <option value="International">International</option>
+              <option value="OPM">OPM</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Energy</span>
+            <select id="song-energy">
+              <option value="Slow">Slow</option>
+              <option value="Mid" selected>Mid</option>
+              <option value="Upbeat">Upbeat</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Duration</span>
+            <input type="text" id="song-duration" value="3:30" pattern="\d+:[0-5]\d" placeholder="3:45" class="mono" />
+          </label>
+        </div>
+
+        <div class="field">
+          <span>Tags</span>
+          <div id="song-tag-chips" class="chip-group"></div>
+          <div class="custom-tag-row">
+            <input type="text" id="custom-tag-input" class="input-sm" placeholder="Custom tag (Enter to add)" autocomplete="off" />
+            <button type="button" id="btn-add-tag" class="btn btn-secondary btn-xs">Add tag</button>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <button type="button" id="btn-delete-in-modal" class="btn btn-danger-ghost hidden">Delete</button>
+          <div class="spacer"></div>
+          <button type="button" class="btn btn-ghost" data-close="modal-song">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== KEY QUICK-EDIT MODAL ==================== -->
+  <div id="modal-key" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="key-modal-title">
+    <div class="modal-backdrop" data-close="modal-key"></div>
+    <div class="modal-box modal-box-sm">
+      <div class="modal-head">
+        <h2 id="key-modal-title">Key / Capo</h2>
+        <button type="button" class="icon-btn" data-close="modal-key" aria-label="Close">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l10 10M13 3L3 13"/></svg>
+        </button>
+      </div>
+      <form id="form-key" class="modal-body">
+        <input type="hidden" id="qk-id" />
+        <div id="qk-song-label" class="qk-label"></div>
+        <div class="form-grid-2">
+          <label class="field">
+            <span>Key</span>
+            <select id="qk-key"></select>
+          </label>
+          <label class="field">
+            <span>Capo</span>
+            <select id="qk-capo">
+              <option value="0">None</option>
+              <option value="1">Capo 1</option>
+              <option value="2">Capo 2</option>
+              <option value="3">Capo 3</option>
+              <option value="4">Capo 4</option>
+              <option value="5">Capo 5</option>
+              <option value="6">Capo 6</option>
+              <option value="7">Capo 7</option>
+              <option value="8">Capo 8</option>
+              <option value="9">Capo 9</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>Shape / Note</span>
+          <input type="text" id="qk-note" placeholder="e.g. play G shape" autocomplete="off" />
+        </label>
+        <div id="qk-capo-hint" class="capo-hint hidden"></div>
+        <div class="modal-foot">
+          <button type="button" class="btn btn-ghost" data-close="modal-key">Cancel</button>
+          <button type="submit" class="btn btn-primary">Update</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== SAVED SETS DRAWER ==================== -->
+  <div id="modal-saved" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="saved-modal-title">
+    <div class="modal-backdrop" data-close="modal-saved"></div>
+    <div class="modal-box modal-box-md">
+      <div class="modal-head">
+        <h2 id="saved-modal-title">Saved Sets</h2>
+        <button type="button" class="icon-btn" data-close="modal-saved" aria-label="Close">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l10 10M13 3L3 13"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="save-inline">
+          <input type="text" id="save-set-name" class="input-sm" placeholder="Set 1 (Friday gig)" />
+          <button type="button" id="btn-confirm-save-set" class="btn btn-primary btn-xs">Save current</button>
+        </div>
+        <div id="saved-list" class="saved-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DATA & BACKUP MODAL ==================== -->
+  <div id="modal-data" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="data-modal-title">
+    <div class="modal-backdrop" data-close="modal-data"></div>
+    <div class="modal-box modal-box-md">
+      <div class="modal-head">
+        <h2 id="data-modal-title">Data &amp; Backup</h2>
+        <button type="button" class="icon-btn" data-close="modal-data" aria-label="Close">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3l10 10M13 3L3 13"/></svg>
+        </button>
+      </div>
+      <div class="modal-body data-body">
+        <div id="data-stats" class="data-stats mono"></div>
+
+        <div class="data-group">
+          <div class="micro-label">Export</div>
+          <div class="btn-row">
+            <button type="button" id="btn-export-backup" class="btn btn-secondary">Backup JSON</button>
+            <button type="button" id="btn-export-songs" class="btn btn-secondary">Export songs.json</button>
+          </div>
+        </div>
+
+        <div class="data-group">
+          <div class="micro-label">Import</div>
+          <div class="import-row">
+            <select id="import-mode" class="select-sm">
+              <option value="merge">Merge (keep mine, add new)</option>
+              <option value="replace">Replace library</option>
+            </select>
+            <label class="btn btn-secondary file-btn">
+              Choose JSON
+              <input type="file" id="input-import-file" accept=".json,application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="data-group">
+          <div class="micro-label">GitHub Repo &amp; Pool</div>
+          <div class="btn-row">
+            <button type="button" id="btn-sync-repo" class="btn btn-secondary">Sync songs.json</button>
+            <button type="button" id="btn-data-reset-pool" class="btn btn-ghost">Reset rolled pool</button>
+            <button type="button" id="btn-restore-defaults" class="btn btn-danger-ghost">Restore defaults</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STAGE MODE OVERLAY ==================== -->
+  <div id="stage-overlay" class="stage-overlay hidden" aria-hidden="true">
+    <div class="stage-bar">
+      <div class="stage-bar-left">
+        <span class="stage-title" id="stage-set-name">Current Set</span>
+        <span class="mono muted" id="stage-set-stats"></span>
+      </div>
+      <div class="stage-bar-right">
+        <button type="button" id="btn-wake" class="btn btn-ghost btn-xs">Awake: Off</button>
+        <button type="button" id="btn-stage-font-down" class="btn btn-ghost btn-xs">A-</button>
+        <button type="button" id="btn-stage-font-up" class="btn btn-ghost btn-xs">A+</button>
+        <button type="button" id="btn-stage-reset-done" class="btn btn-ghost btn-xs">Uncheck</button>
+        <button type="button" id="btn-stage-exit" class="btn btn-primary btn-xs">Exit</button>
+      </div>
+    </div>
+    <ol id="stage-list" class="stage-list"></ol>
+  </div>
+
+  <!-- ==================== TOAST ==================== -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite">
+    <span id="toast-msg"></span>
+    <button type="button" id="toast-action" class="toast-action hidden"></button>
+  </div>
+
+  <script src="./songs-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
+
